@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assets for {{ char }}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css"> <style>
+        /* Results page ke liye thodi extra styling */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            overflow-y: auto;
+            max-height: 70vh;
+        }
+        .asset-card {
+            width: 100%;
+            border-radius: 10px;
+            border: 2px solid #c9a227;
+            transition: 0.3s;
+        }
+        .asset-card:hover { transform: scale(1.05); }
+        .back-btn {
+            margin-top: 20px;
+            display: inline-block;
+            text-decoration: none;
+            color: #c9a227;
+            border: 1px solid #c9a227;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="portal-container" style="width: 90%; max-width: 1000px; height: auto;">
+        <header>
+            <h1 class="glow-text">ASSETS FOR {{ char }}</h1>
+        </header>
+
+        <main class="gallery">
+            {% if images %}
+                {% for img_path in images %}
+                    <img src="/static/{{ img_path }}" class="asset-card" alt="Asset">
+                {% endfor %}
+            {% else %}
+                <p>No treasures found in the cultivation world...</p>
+            {% endif %}
+        </main>
+
+        <footer>
+            <a href="/" class="back-btn">Back to Portal</a>
+            <p style="margin-top: 15px;">Masterminded by Ananya Kulal</p>
+        </footer>
+    </div>
+</body>
+</html>

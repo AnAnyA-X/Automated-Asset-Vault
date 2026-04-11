@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Untamed Asset Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="portal-container">
+        <div class="overlay"></div>
+        
+        <header>
+            <h1 class="glow-text">THE UNTAMED</h1>
+            <p class="subtitle">Summoning your favorite aesthetic assets...</p>
+        </header>
+
+        <main class="search-box">
+            <form action="/get_pics" method="POST">
+                <div class="input-group">
+                    <label for="character">Who are we looking for?</label>
+                    <input type="text" name="character" placeholder="e.g. Wei Wuxian, Lan Wangji..." required>
+                </div>
+
+                <div class="input-group">
+                    <label for="num_pics">How many treasures (images)?</label>
+                    <input type="number" name="num_pics" min="1" max="20" value="5">
+                </div>
+
+                <button type="submit" class="summon-btn">
+                    <span>SUMMON ASSETS</span>
+                </button>
+            </form>
+        </main>
+
+        <footer>
+            <p>Crafted for the Cultivators of Content</p>
+            <p>created by Ananya Kulal</p>
+        </footer>
+    </div>
+</body>
+</html>
