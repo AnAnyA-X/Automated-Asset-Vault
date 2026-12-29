@@ -11,6 +11,10 @@ Aesthetic UX: Custom CSS with a "Cultivation World" theme (Glow effects & Cinzel
 
 Modular Design: Separates the scraping logic from the display logic for better scalability.
 
+Screenshots:
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/60f3ca21-752e-45bf-b5ab-1cd292a000da" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/0bbdb76d-5f47-4e79-8e74-ec3b6ca9221c" />
+
 Tech Stack:
 
 Language: Python 3.x
